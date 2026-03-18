@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TeamLab - Progetto Collaborativo</title>
+    <link href="https://fonts.googleapis.com/css2?family=Segoe+UI:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        /* Reset e Stili Generali */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #f8f9fa;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        /* Header / Navbar */
+        header {
+            background-color: #5152a4;
+            color: white;
+            padding: 1rem 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: bold;
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+        }
+
+        nav ul li {
+            margin-left: 20px;
+        }
+
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            font-size: 0.9rem;
+            transition: opacity 0.3s;
+        }
+
+        nav ul li a:hover {
+            opacity: 0.7;
+        }
+
+        /* Hero Section */
+        .hero {
+            background-color: #6a6cc2;
+            color: white;
+            text-align: center;
+            padding: 80px 20px;
+        }
+
+        .hero h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+        }
+
+        .hero p {
+            font-size: 1.1rem;
+            font-weight: 300;
+        }
+
+        /* Container per sezioni */
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 60px 20px;
+            text-align: center;
+        }
+
+        h2 {
+            color: #5152a4;
+            font-size: 2rem;
+            margin-bottom: 40px;
+        }
+
+        /* Grid per Features e Team */
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+        }
+
+        .card {
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+            transition: transform 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+        }
+
+        /* Icone e Avatar */
+        .icon {
+            font-size: 2rem;
+            margin-bottom: 15px;
+            display: block;
+        }
+
+        .avatar {
+            width: 80px;
+            height: 80px;
+            background-color: #5152a4;
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 20px;
+            font-weight: bold;
+            font-size: 1.5rem;
+        }
+
+        /* Testi Card */
+        .card h3 {
+            margin-bottom: 10px;
+            color: #5152a4;
+        }
+
+        .card p {
+            font-size: 0.9rem;
+            color: #666;
+        }
+
+        .role-detail {
+            font-style: italic;
+            margin-top: 5px;
+            display: block;
+        }
+
+        /* Contatti */
+        .contact-section {
+            padding: 40px 20px;
+            text-align: left;
+            max-width: 1100px;
+            margin: 0 auto;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #1a1a1a;
+            color: #ccc;
+            text-align: center;
+            padding: 30px 20px;
+            font-size: 0.85rem;
+        }
+
+        footer p {
+            margin: 5px 0;
+        }
+
+        .version {
+            color: #6a6cc2;
+            font-weight: bold;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .hero h1 { font-size: 1.8rem; }
+            header { flex-direction: column; gap: 10px; }
+            nav ul li { margin: 0 10px; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo">TeamLab</div>
+        <nav>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#features">Features</a></li>
+                <li><a href="#team">Team</a></li>
+                <li><a href="#contatti">Contatti</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero" id="home">
+        <h1>Benvenuti nel Progetto Collaborativo</h1>
+        <p>Un esempio di sviluppo team con Git</p>
+    </section>
+
+    <section class="container" id="features">
+        <h2>Features del Progetto</h2>
+        <div class="grid">
+            <div class="card">
+                <span class="icon">🚀</span>
+                <h3>Velocità</h3>
+                <p>Prestazioni ottimizzate per un'esperienza fluida</p>
+            </div>
+            <div class="card">
+                <span class="icon">🎨</span>
+                <h3>Design Moderno</h3>
+                <p>Interfaccia pulita e responsive</p>
+            </div>
+            <div class="card">
+                <span class="icon">🔒</span>
+                <h3>Sicurezza</h3>
+                <p>Protocolli di sicurezza avanzati</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="container" id="team">
+        <h2>Il Nostro Team</h2>
+        <div class="grid">
+            <div class="card">
+                <div class="avatar">MR</div>
+                <h3>Aurelio</h3>
+                <p>Lead Developer</p>
+                <span class="card p role-detail">Backend & Infrastructure</span>
+            </div>
+            <div class="card">
+                <div class="avatar">LB</div>
+                <h3>Maria</h3>
+                <p>Frontend Developer</p>
+                <span class="card p role-detail">UI/UX Design</span>
+            </div>
+            <div class="card">
+                <div class="avatar">GV</div>
+                <h3>Davide</h3>
+                <p>Full Stack Developer</p>
+                <span class="card p role-detail">Integration & Testing</span>
+            </div>
+        </div>
+    </section>
+
+    <section class="contact-section" id="contatti">
+        <h2>Contattaci</h2>
+        <p>Email: <strong>info@teamlab.local</strong></p>
+    </section>
+
+    <footer>
+        <p>© 2025 TeamLab - Progetto Didattico Git</p>
+        <p>Versione: <span class="version">2.0.0</span> - Rilascio Stabile</p>
+    </footer>
+
+</body>
+</html>
